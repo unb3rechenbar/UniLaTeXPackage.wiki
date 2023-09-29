@@ -8,4 +8,4 @@ Installation für Windows: [Zur Seite](https://github.com/unb3rechenbar/UniLaTeX
 # David
 
 # Arto
-Die Dokumentation des Pakage Arto befindet sich unter [diese Seite](sgf)
+Die Dokumentation des Pakage Arto befindet sich unter [diese Seite](https://github.com/unb3rechenbar/UniLaTeXPackage/wiki/Arto-pakage)
