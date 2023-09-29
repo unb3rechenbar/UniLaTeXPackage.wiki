@@ -22,14 +22,14 @@ Nun muss man nur den Extention Latex Workshop in VSCode installieren und eine ma
 # Pakage anwenden
 Die Flexibilität von MikTex erlaubt seine eigene Packete anzuwenden. Dafür muss man die TexMF Struktur anwenden: 
 
-   | mytextmf
-      | tex
-          |latex
-              |Pakete 1
-                 PackageName1.sty
-                  ...
-              |Pakete 2
-               ...
+    | mytextmf
+       | tex
+           |latex
+               |Pakete 1
+                  PackageName1.sty
+                   ...
+               |Pakete 2
+                ...
 
 Wenn das Ordner für die persönlische Pakete erzeugt ist, muss man einfach in MikTex unter die Kategorie **Settings** und dann **Directories** eine neue Variable addieren. Wähle dafür den komplete Pfad von _mytextmf_. Z.B. `C:\User\Document\LatexStuff\mytextmf`. Ich empfehle dann den Rechner neuzustarten, sodass das System unseren Variable wieder schön populiert.   
 Schleißlich kann man in seinem main.tex einfach \includepackage{PackageName1} anrufen.
