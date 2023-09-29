@@ -20,7 +20,7 @@ Weiter nehmen wir an, dass den programm in C:\Strawberry installiert wurde. Wenn
 Nun muss man nur den Extention Latex Workshop in VSCode installieren und eine main.tex erzeugen. Um das PDF zu kompilieren muss man die kleine grünne Pfeile drüken.
 
 # Pakage anwenden
-Die Flexibilität von MikTex erlaubt seine eigene Packete anzuwenden. Dafür muss man die TexMF Struktur anwenden:
+Die Flexibilität von MikTex erlaubt seine eigene Packete anzuwenden. Dafür muss man die TexMF Struktur anwenden: 
 
    | mytextmf
       | tex
