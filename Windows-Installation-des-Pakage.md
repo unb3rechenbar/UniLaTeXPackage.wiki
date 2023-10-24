@@ -11,15 +11,15 @@ Es kann sein, dass Pop-ups für fehlende Pakete angezeigt sind, das Wahl von Que
 
 ## Strawberry Perl
 Dann brauchen wir Strawbery Perl, der eine Umgebung ist.. https://strawberryperl.com/ Zu installieren ist die 64bit version des Programms.  
-Weiter nehmen wir an, dass den programm in C:\Strawberry installiert wurde. Wenn das Programm installiert ist, sollten die folgende environement variables im Path regisitriert werden:
+Weiter nehmen wir an, dass den programm in C:\Strawberry installiert wurde. Wenn das Programm installiert ist, sollten die folgende environement variables im Path regisitriert werden, sodass latex leicht zugriff zu den Environment hat:
 * C:\Strawberry\perl\site\bin
 * C:\Strawberry\c\bin
 * C:\Strawberry\perl\bin
 
 ## VSCode benutzen
-Nun muss man nur den Extention **Latex Workshop** in VSCode installieren und eine main.tex erzeugen. Um das PDF zu kompilieren muss man die kleine grünne Pfeile drüken.
+Nun muss man nur den Extention **Latex Workshop** in VSCode installieren und eine main.tex erzeugen. Um das PDF zu kompilieren muss man die kleine grünne Pfeile drüken (wenn man sie finden) anstoten im terminal, in der Ordner des main.tex sein und die folgende Befehl geben: `pdflatex main.tex` .
 
-# Pakage anwenden
+# Eigenes Pakage anwenden
 Die Flexibilität von MikTex erlaubt seine eigene Packete anzuwenden. Dafür muss man die TexMF Struktur anwenden: 
 
     | mytextmf
